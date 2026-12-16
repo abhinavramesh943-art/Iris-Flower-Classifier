@@ -24,9 +24,7 @@ Result table:-
 
 Model| Test Accuracy
 
- Baseline Classifier| 33.33%
- K-Nearest Neighbours (KNN)| 100%
- Decision Tree| 96.67%
+ Baseline Classifier| 33.33%K-Nearest Neighbours (KNN)| 100%Decision Tree| 96.67%
 
 Conclusion:-
 
