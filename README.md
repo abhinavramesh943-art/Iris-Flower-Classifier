@@ -1,6 +1,6 @@
 # Iris-Flower-Classifier
 
-Based on the three modelsI would choose the K-Nearest Neighbours (KNN) model because it achieved the highest test accuracy of 100%. It performed better than the Decision Tree model, which achieved 96.67%, and the baseline model, which achieved 33.33%. The results demonstrate that KNN effectively classified all the Iris flower samples in the test dataset. Therefore, KNN is the best-performing model among the three models evaluated in this project.
+Based on the three models I would choose the K-Nearest Neighbours (KNN) model because it achieved the highest test accuracy of 100%. It performed better than the Decision Tree model, which achieved 96.67%, and the baseline model, which achieved 33.33%. The results demonstrate that KNN effectively classified all the Iris flower samples in the test dataset. Therefore, KNN is the best-performing model among the three models evaluated in this project.
 
 Colab Notebook:-
 
@@ -24,9 +24,9 @@ Result table:-
 
 Model| Test Accuracy
 
-Baseline Classifier| 33.33%
-K-Nearest Neighbours (KNN)| 100%
-Decision Tree| 96.67%
+ Baseline Classifier| 33.33%
+ K-Nearest Neighbours (KNN)| 100%
+ Decision Tree| 96.67%
 
 Conclusion:-
 
