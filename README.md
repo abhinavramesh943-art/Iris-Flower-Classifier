@@ -32,6 +32,7 @@ K-Nearest Neighbours (KNN)| 100%
 
 Decision Tree| 96.67%
 
+
 Conclusion:-
 
 The Iris Flower Classification project successfully demonstrated the implementation of machine learning classification algorithms.Three models, namely the Baseline Classifier, K-Nearest Neighbours, and Decision Tree, were trained and evaluated using the Iris dataset. Both KNN and Decision Tree performed significantly better than the baseline model.This project helped demonstrate the fundamentals of data exploration, visualisation, model training, and evaluation.
